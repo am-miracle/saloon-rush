@@ -1,0 +1,322 @@
+{
+  "instance": "tier1-05",
+  "routes": {
+    "speedster-1": [
+      {
+        "t": 13,
+        "cmd": "go",
+        "to": "T3"
+      },
+      {
+        "t": 34,
+        "cmd": "pickup",
+        "order": "O-0006"
+      },
+      {
+        "t": 34,
+        "cmd": "pickup",
+        "order": "O-0003"
+      },
+      {
+        "t": 36,
+        "cmd": "go",
+        "to": "F9"
+      },
+      {
+        "t": 36,
+        "cmd": "dropoff",
+        "order": "O-0006"
+      },
+      {
+        "t": 42,
+        "cmd": "go",
+        "to": "T1"
+      },
+      {
+        "t": 42,
+        "cmd": "pickup",
+        "order": "O-0002"
+      },
+      {
+        "t": 42,
+        "cmd": "pickup",
+        "order": "O-0008"
+      },
+      {
+        "t": 42,
+        "cmd": "pickup",
+        "order": "O-0009"
+      },
+      {
+        "t": 46,
+        "cmd": "go",
+        "to": "F3"
+      },
+      {
+        "t": 46,
+        "cmd": "dropoff",
+        "order": "O-0002"
+      },
+      {
+        "t": 46,
+        "cmd": "dropoff",
+        "order": "O-0003"
+      },
+      {
+        "t": 56,
+        "cmd": "go",
+        "to": "F15"
+      },
+      {
+        "t": 56,
+        "cmd": "dropoff",
+        "order": "O-0009"
+      },
+      {
+        "t": 60,
+        "cmd": "go",
+        "to": "F10"
+      },
+      {
+        "t": 60,
+        "cmd": "dropoff",
+        "order": "O-0008"
+      },
+      {
+        "t": 73,
+        "cmd": "go",
+        "to": "T3"
+      },
+      {
+        "t": 73,
+        "cmd": "pickup",
+        "order": "O-0004"
+      },
+      {
+        "t": 73,
+        "cmd": "pickup",
+        "order": "O-0005"
+      },
+      {
+        "t": 80,
+        "cmd": "go",
+        "to": "F11"
+      },
+      {
+        "t": 80,
+        "cmd": "dropoff",
+        "order": "O-0005"
+      },
+      {
+        "t": 82,
+        "cmd": "go",
+        "to": "F4"
+      },
+      {
+        "t": 82,
+        "cmd": "dropoff",
+        "order": "O-0004"
+      },
+      {
+        "t": 92,
+        "cmd": "go",
+        "to": "T1"
+      },
+      {
+        "t": 92,
+        "cmd": "pickup",
+        "order": "O-0014"
+      },
+      {
+        "t": 92,
+        "cmd": "pickup",
+        "order": "O-0015"
+      },
+      {
+        "t": 92,
+        "cmd": "pickup",
+        "order": "O-0012"
+      },
+      {
+        "t": 92,
+        "cmd": "pickup",
+        "order": "O-0013"
+      },
+      {
+        "t": 103,
+        "cmd": "go",
+        "to": "F19"
+      },
+      {
+        "t": 103,
+        "cmd": "dropoff",
+        "order": "O-0015"
+      },
+      {
+        "t": 107,
+        "cmd": "go",
+        "to": "F11"
+      },
+      {
+        "t": 107,
+        "cmd": "dropoff",
+        "order": "O-0014"
+      },
+      {
+        "t": 109,
+        "cmd": "go",
+        "to": "F14"
+      },
+      {
+        "t": 109,
+        "cmd": "dropoff",
+        "order": "O-0012"
+      },
+      {
+        "t": 114,
+        "cmd": "go",
+        "to": "F15"
+      },
+      {
+        "t": 114,
+        "cmd": "dropoff",
+        "order": "O-0013"
+      },
+      {
+        "t": 119,
+        "cmd": "go",
+        "to": "T2"
+      },
+      {
+        "t": 119,
+        "cmd": "pickup",
+        "order": "O-0010"
+      },
+      {
+        "t": 119,
+        "cmd": "pickup",
+        "order": "O-0019"
+      },
+      {
+        "t": 119,
+        "cmd": "pickup",
+        "order": "O-0020"
+      },
+      {
+        "t": 119,
+        "cmd": "pickup",
+        "order": "O-0001"
+      },
+      {
+        "t": 135,
+        "cmd": "go",
+        "to": "F8"
+      },
+      {
+        "t": 135,
+        "cmd": "dropoff",
+        "order": "O-0020"
+      },
+      {
+        "t": 137,
+        "cmd": "go",
+        "to": "F2"
+      },
+      {
+        "t": 137,
+        "cmd": "dropoff",
+        "order": "O-0010"
+      },
+      {
+        "t": 137,
+        "cmd": "dropoff",
+        "order": "O-0019"
+      },
+      {
+        "t": 139,
+        "cmd": "go",
+        "to": "T1"
+      },
+      {
+        "t": 139,
+        "cmd": "pickup",
+        "order": "O-0011"
+      },
+      {
+        "t": 139,
+        "cmd": "pickup",
+        "order": "O-0016"
+      },
+      {
+        "t": 139,
+        "cmd": "pickup",
+        "order": "O-0018"
+      },
+      {
+        "t": 143,
+        "cmd": "go",
+        "to": "F8"
+      },
+      {
+        "t": 143,
+        "cmd": "dropoff",
+        "order": "O-0016"
+      },
+      {
+        "t": 150,
+        "cmd": "go",
+        "to": "F12"
+      },
+      {
+        "t": 150,
+        "cmd": "dropoff",
+        "order": "O-0011"
+      },
+      {
+        "t": 150,
+        "cmd": "dropoff",
+        "order": "O-0018"
+      },
+      {
+        "t": 159,
+        "cmd": "go",
+        "to": "T2"
+      },
+      {
+        "t": 159,
+        "cmd": "pickup",
+        "order": "O-0017"
+      },
+      {
+        "t": 159,
+        "cmd": "pickup",
+        "order": "O-0007"
+      },
+      {
+        "t": 161,
+        "cmd": "go",
+        "to": "F1"
+      },
+      {
+        "t": 161,
+        "cmd": "dropoff",
+        "order": "O-0017"
+      },
+      {
+        "t": 164,
+        "cmd": "go",
+        "to": "F10"
+      },
+      {
+        "t": 164,
+        "cmd": "dropoff",
+        "order": "O-0001"
+      },
+      {
+        "t": 164,
+        "cmd": "dropoff",
+        "order": "O-0007"
+      }
+    ]
+  }
+}
